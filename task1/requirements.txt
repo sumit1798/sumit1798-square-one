@@ -1,3 +1,4 @@
+
 # Core data handling
 numpy
 pandas
@@ -5,13 +6,15 @@ pandas
 # Machine learning
 scikit-learn
 catboost
+xgboost
+lightgbm
 
 # Chess move parsing and reconstruction
 python-chess
 
-# Exploratory data analysis and visualization
-matplotlib
-seaborn
+# Data processing and progress bars
+tqdm
+kagglehub
 
-# Model and data serialization
-joblib
+# Visualization
+matplotlib
