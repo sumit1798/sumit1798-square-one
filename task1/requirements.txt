@@ -1,0 +1,17 @@
+# Core data handling
+numpy
+pandas
+
+# Machine learning
+scikit-learn
+catboost
+
+# Chess move parsing and reconstruction
+python-chess
+
+# Exploratory data analysis and visualization
+matplotlib
+seaborn
+
+# Model and data serialization
+joblib
